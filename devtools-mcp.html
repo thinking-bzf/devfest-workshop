@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chrome DevTools MCP | DevFest Workshop 2025</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo sparkle">DevFest Workshop</div>
+        <ul>
+            <li><a href="index.html">主页</a></li>
+            <li><a href="gdg-devfest.html">GDG & DevFest</a></li>
+            <li><a href="devtools-mcp.html">DevTools MCP</a></li>
+            <li><a href="about.html">关于我</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>
+            Chrome <span class="gradient-text">DevTools</span><br>
+            <span class="gradient-text">MCP Server</span>
+        </h1>
+        <p>
+            让 AI 助手能够直接操作浏览器<br>
+            革新 Web 开发和调试体验
+        </p>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="content-section">
+            <h2>🤖 什么是 MCP？</h2>
+            <p>
+                <strong>Model Context Protocol (MCP)</strong> 是一个开放标准，用于在 AI 模型和外部工具之间建立连接。
+                它使 AI 助手能够安全地访问和操作各种开发工具和服务。
+            </p>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-icon">🔌</div>
+                    <h3>标准化接口</h3>
+                    <p>统一的协议让不同的 AI 模型可以与各种工具无缝集成</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🔒</div>
+                    <h3>安全可控</h3>
+                    <p>细粒度的权限控制，确保 AI 操作的安全性</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🚀</div>
+                    <h3>易于扩展</h3>
+                    <p>开发者可以轻松创建自己的 MCP 服务器</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2>🔧 Chrome DevTools MCP Server</h2>
+            <p>
+                Chrome DevTools MCP Server 是一个将 Chrome 开发者工具的强大功能暴露给 AI 助手的服务。
+                通过这个 MCP 服务器，AI 可以：
+            </p>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-icon">🌐</div>
+                    <h3>控制浏览器</h3>
+                    <p>导航页面、点击元素、填写表单等</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📊</div>
+                    <h3>性能分析</h3>
+                    <p>运行性能追踪、分析 Core Web Vitals</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🔍</div>
+                    <h3>网络监控</h3>
+                    <p>查看网络请求、分析响应数据</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📝</div>
+                    <h3>控制台访问</h3>
+                    <p>读取控制台日志、执行 JavaScript 代码</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📸</div>
+                    <h3>截图快照</h3>
+                    <p>捕获页面截图和可访问性树快照</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🎨</div>
+                    <h3>样式调试</h3>
+                    <p>动态修改页面样式、测试响应式设计</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2>💡 使用场景</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>🐛 自动化调试</h3>
+                    <p>让 AI 帮你找出页面中的问题，自动分析错误日志和性能瓶颈</p>
+                </div>
+                <div class="card">
+                    <h3>⚡ 性能优化</h3>
+                    <p>AI 可以自动运行性能测试，提供优化建议</p>
+                </div>
+                <div class="card">
+                    <h3>🧪 自动化测试</h3>
+                    <p>通过自然语言描述测试场景，AI 自动执行测试步骤</p>
+                </div>
+                <div class="card">
+                    <h3>🎨 UI/UX 检查</h3>
+                    <p>让 AI 分析页面布局、可访问性和用户体验问题</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2>🎯 Workshop 中的实践</h2>
+            <p>在本次 DevFest Workshop 中，我们将通过实际案例展示：</p>
+            <ul style="font-size: 1.125rem; color: var(--text-light); margin-left: 2rem; line-height: 2;">
+                <li>如何安装和配置 Chrome DevTools MCP Server</li>
+                <li>使用 AI 助手进行网页性能分析</li>
+                <li>通过 MCP 自动化常见的开发任务</li>
+                <li>创建自定义的网页调试工作流</li>
+                <li>将 DevTools MCP 集成到现有开发流程中</li>
+            </ul>
+        </div>
+
+        <div class="content-section">
+            <h2>🚀 技术亮点</h2>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-icon">⚙️</div>
+                    <h3>实时交互</h3>
+                    <p>AI 可以实时查看和操作浏览器，立即获得反馈</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🎓</div>
+                    <h3>上下文理解</h3>
+                    <p>AI 能理解页面结构和状态，提供更智能的建议</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🔄</div>
+                    <h3>工作流自动化</h3>
+                    <p>将重复的调试任务自动化，提升开发效率</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-section" style="background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(236, 72, 153, 0.1));">
+            <h2>🎓 开始学习</h2>
+            <p style="text-align: center; font-size: 1.25rem;">
+                准备好探索 Chrome DevTools MCP 的强大功能了吗？
+            </p>
+            <div class="btn-group" style="margin-top: 2rem;">
+                <a href="about.html" class="btn btn-primary">
+                    认识讲师
+                </a>
+                <a href="https://github.com/modelcontextprotocol/servers/tree/main/src/chrome-devtools"
+                   target="_blank" class="btn btn-secondary">
+                    📚 官方文档
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 awsling | Google DevFest Workshop</p>
+        <p>Made with 💜 for the developer community</p>
+    </footer>
+</body>
+</html>
